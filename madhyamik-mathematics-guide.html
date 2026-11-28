@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhyamik Math 2027: Ganit Prakash Chapters & Important Topics</title>
+  <meta name="description" content="WBBSE Class 10 Mathematics: every Ganit Prakash chapter grouped by topic, the theorems and constructions to master, and a revision plan, in English and Bengali.">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+ 
+</head>
+<body>
+
+  
+  <header class="site-header seq-header">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between py-2 py-lg-3">
+
+        <!-- Left: Official TUTOPIA Blue Box Logo with Glowing Yellow Bulb -->
+        <a href="tutopia-madhyamik-2027.html" class="tutopia-brand" aria-label="Tutopia Home">
+          <img src="./logo-new.webp" alt="tutopia madhyamik subject" style="width: 150px; height:auto;">
+        </a>
+
+        <!-- Desktop Navigation Links (>= 992px) -->
+        <nav class="d-none d-lg-flex align-items-center gap-4 mx-auto" aria-label="History Guide Navigation">
+          <a href="#chapters-guide" class="desktop-nav-link">Chapters</a>
+          <a href="#question-pattern" class="desktop-nav-link">Question pattern</a>
+          <a href="#revision" class="desktop-nav-link">Revision</a>
+          <a href="#faqs" class="desktop-nav-link">FAQs</a>
+        </nav>
+
+        <!-- Spacer on Desktop to balance centered nav links -->
+        <div class="d-none d-lg-block" style="width: 112px;"></div>
+
+        <!-- Mobile Right Text Link (< 992px) -->
+        <a href="#question-pattern" class="d-inline-block d-lg-none mobile-guide-link">
+          Mathematics  guide
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="history-hero" id="chapters">
+    <div class="container">
+      <div class="row align-items-end">
+
+        <!-- LEFT COLUMN: HEADINGS & DESCRIPTION -->
+        <div class="col-12 col-lg-4 hero-left-col">
+          <div class="hero-kicker seq-item" style="--delay: 80ms;">
+            WBBSE &nbsp;/&nbsp; CLASS 10 Mathematics 
+          </div>
+
+          <h1 class="hero-main-title seq-item" style="--delay: 170ms;">
+            Madhyamik Mathematics  2027 
+          </h1>
+
+          <div class="hero-yellow-subtitle seq-item" style="--delay: 260ms;">
+            Chapter-wise preparation
+          </div>
+
+          <!-- Desktop Bengali & Supporting Description -->
+          <div class="seq-item" style="--delay: 350ms;">
+            
+            <p class="hero-desc-text">
+              Mathematics (গণিত) follows the Ganit Prakash textbook, and the paper draws questions from every part of it: arithmetic, algebra, geometry, mensuration, trigonometry and statistics. Because every area is tested, the safest plan is to practise all of them, then put extra time into the long-answer topics — theorems, constructions and mensuration problems — where marks add up fastest.
+
+            </p>
+            <p class="hero-bengali-text font-bengali">
+              <b>Exam date</b>: WBBSE's official routine puts Mathematics on Monday, 22 February 2027, after a two-day weekend gap. The board has proposed moving all papers to March because of Census 2027 duties; under that proposal, Mathematics would be on Friday, 12 March 2027. We'll update this page as soon as the board confirms.
+
+            </p>
+            <p class="hero-bengali-text font-bengali">
+              <b>Marks and time</b>: 90 written + 10 internal. The paper mixes multiple-choice, fill-in-the-blanks, true/false, short two-mark questions and longer three- to five-mark problems.</p>
+          </div>
+
+          
+         
+        </div>
+
+        <!-- CENTER COLUMN: DESKTOP 3 SCHOOL STUDENTS ANCHORED TO BOTTOM -->
+        <div class="col-lg-4 justify-content-center align-self-end">
+          <div class="students-stage seq-student" style="margin-left: -24px; margin-right: -24px;">
+           <img src="./boy.webp" alt="" class="img-fluid">
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: TRANSLUCENT FROSTED BLUE GLASS ENQUIRY CARD -->
+        <div class="col-12 col-lg-4 hero-form-col">
+          <div class="glass-enquiry-card seq-card" id="enquiry-card">
+            <h2 class="glass-card-title">Student enquiry</h2>
+            <p class="glass-card-sub">Ask about Geography preparation</p>
+
+            <form id="historyEnquiryForm" novalidate>
+              <div class="mb-2 pb-1">
+                <label for="histStudentName" class="glass-field-label">Student name</label>
+                <input
+                  type="text"
+                  id="histStudentName"
+                  class="glass-white-input"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+
+              <div class="mb-2 pb-1">
+                <label for="histMobileNumber" class="glass-field-label">Mobile number</label>
+                <input
+                  type="tel"
+                  id="histMobileNumber"
+                  class="glass-white-input"
+                  placeholder="Enter a 10-digit number"
+                  maxlength="10"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="histQuestion" class="glass-field-label">Your question (optional)</label>
+                <input
+                  type="text"
+                  id="histQuestion"
+                  class="glass-white-input"
+                  placeholder="What would you like to know?"
+                />
+              </div>
+
+              <div id="histFormToast" class="d-none rounded-3 p-2 px-3 mb-3 small fw-semibold"></div>
+
+              <button type="submit" class="btn-submit-history">
+                Submit enquiry
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+ <section class="chapters-section stagger-group py-5" id="chapters-by-topic">
+  <div class="container">
+    <h2 class="pattern-heading stagger-child" style="--stagger-delay: 0ms;">
+      Chapters by topic
+    </h2>
+
+    <div class="table-responsive stagger-child mt-4" style="--stagger-delay: 150ms;">
+      <table class="table table-bordered align-top" style="border-color: #000;">
+        <thead>
+          <tr style="background-color: #f2f2f2;">
+            <th scope="col" style="width: 30%; font-weight: normal; padding: 10px 12px;">Topic</th>
+            <th scope="col" style="width: 30%; font-weight: normal; padding: 10px 12px;">
+              Ganit Prakash chapters
+            </th>
+            <th scope="col" style="width: 40%; font-weight: normal; padding: 10px 12px;">অধ্যায়</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding: 10px 12px;">
+              <div class="d-flex justify-content-between align-items-start">
+                <span>Arithmetic</span>
+                
+              </div>
+            </td>
+            <td style="padding: 10px 12px;">
+              Simple interest,
+              compound interest and
+              uniform rate of
+              increase or decrease;
+              partnership business
+            </td>
+            <td style="padding: 10px 12px;">
+              সরল সুদকষা; চক্রবৃদ্ধি সুদ ও
+              সমহারে বৃদ্ধি বা হ্রাস; অংশীদারি
+              কারবার
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 10px 12px;">
+              <div class="d-flex justify-content-between align-items-start">
+                <span>Algebra</span>
+                
+              </div>
+            </td>
+            <td style="padding: 10px 12px;">
+              Quadratic equations in one variable; ratio and proportion; quadratic surds; variation
+            </td>
+            <td style="padding: 10px 12px;">
+             একচলবিশিষ্ট দ্বিঘাত সমীকরণ; অনুপাত ও সমানুপাত; দ্বিঘাত করণী; ভেদ
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 10px 12px;">
+              <div class="d-flex justify-content-between align-items-start">
+                <span>Geometry — theorems</span>
+                
+              </div>
+            </td>
+            <td style="padding: 10px 12px;">
+              Circle; angles in a circle; cyclic quadrilateral; tangent to a circle; similarity; Pythagoras' theorem
+            </td>
+            <td style="padding: 10px 12px;">
+             বৃত্ত সম্পর্কিত উপপাদ্য; বৃত্তস্থ কোণ সম্পর্কিত উপপাদ্য; বৃত্তস্থ চতুর্ভুজ; বৃত্তের স্পর্শক; সদৃশতা; পিথাগোরাসের উপপাদ্য
+            </td>
+          </tr>
+           <tr>
+            <td style="padding: 10px 12px;">
+              <div class="d-flex justify-content-between align-items-start">
+                <span>Geometry — construction</span>
+                
+              </div>
+            </td>
+            <td style="padding: 10px 12px;">
+              Circumcircle and incircle of a triangle; tangent to a circle; mean proportional
+            </td>
+            <td style="padding: 10px 12px;">
+             ত্রিভুজের পরিবৃত্ত ও অন্তর্বৃত্ত অঙ্কন; বৃত্তের স্পর্শক অঙ্কন; মধ্যসমানুপাতী নির্ণয়
+           </td>
+          </tr>
+           <tr>
+            <td style="padding: 10px 12px;">
+              <div class="d-flex justify-content-between align-items-start">
+                <span>Mensuration</span>
+                
+              </div>
+            </td>
+            <td style="padding: 10px 12px;">
+              Cuboid; right circular cylinder; sphere; right circular cone; real-life problems on solids
+            </td>
+            <td style="padding: 10px 12px;">
+            আয়তঘন; লম্ব বৃত্তাকার চোঙ; গোলক; লম্ব বৃত্তাকার শঙ্কু; বিভিন্ন ঘনবস্তু সংক্রান্ত বাস্তব সমস্যা
+            </td>
+          </tr>
+          <tr>
+            <td style="padding: 10px 12px;">
+              <div class="d-flex justify-content-between align-items-start">
+                <span>Trigonometry</span>
+                
+              </div>
+            </td>
+            <td style="padding: 10px 12px;">
+              Trigonometric ratios and identities; ratios of complementary angles; height and distance
+            </td>
+            <td style="padding: 10px 12px;">
+            ত্রিকোণমিতিক অনুপাত ও অভেদাবলি; পূরক কোণের ত্রিকোণমিতিক অনুপাত; উচ্চতা ও দূরত্ব
+           </td>
+          </tr>
+           <tr>
+            <td style="padding: 10px 12px;">
+              <div class="d-flex justify-content-between align-items-start">
+                <span>Statistics</span>
+                
+              </div>
+            </td>
+            <td style="padding: 10px 12px;">
+              Mean, median, mode and ogive
+            </td>
+            <td style="padding: 10px 12px;">
+            রাশিবিজ্ঞান (গড়, মধ্যমা, সংখ্যাগুরু মান, ওজাইভ)
+          </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+  <!-- =========================================================
+       4. YOUR CHAPTER-WISE GUIDE (#chapters-guide)
+       - Soft ice-blue (#EAF3FA), 2-col desktop (col-lg-6), 1-col mobile
+       - One-by-one staggered reveal (01 -> 08) & hover lift
+       ========================================================= -->
+  <section class="chapter-guide-section py-5 stagger-group" id="chapters-guide">
+    <div class="container py-lg-2">
+      <h2 class="chapter-guide-heading stagger-child" style="--stagger-delay: 0ms;">
+        What to focus on in each topic</h2>
+      <p class="chapter-guide-sub stagger-child" style="--stagger-delay: 70ms;">
+        Build a timeline, connect the causes and events, and explain what changed.
+      </p>
+
+      <div class="row g-3 g-lg-4">
+        <!-- Chapter 01 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 120ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">01</span>
+            <div>
+              <h3 class="chapter-title"> Geometry theorems</h3>
+              <p class="chapter-desc">
+                Proofs carry big marks and follow fixed steps. Learn each theorem's statement, figure, "given", "to prove", construction and proof as one unit. Practise writing them out in full, not just reading them.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 02 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 200ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">02</span>
+            <div>
+              <h3 class="chapter-title">Constructions</h3>
+              <p class="chapter-desc">
+               Usually one long question. Use a sharp pencil and compass, keep the construction lines visible, and write the steps of construction underneath — the steps carry marks too.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 03 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 280ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">03</span>
+            <div>
+              <h3 class="chapter-title">Mensuration</h3>
+              <p class="chapter-desc">
+                Problems on cylinders, cones, spheres and combinations of solids. Memorise the formula sheet for volume and surface area, and practise word problems where one solid is melted and recast into another.
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 04 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 360ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">04</span>
+            <div>
+              <h3 class="chapter-title">Algebra</h3>
+              <p class="chapter-desc">
+             Quadratic equations (by factorisation and formula and by checking the nature of roots), ratios and proportions, surds, and variation. These are reliable short and medium questions — practise until they are quick.
+             </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 05 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 440ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">05</span>
+            <div>
+              <h3 class="chapter-title">Arithmetic</h3>
+              <p class="chapter-desc">
+               Simple and compound interest, growth and depreciation, and partnership. Mostly formula-based word problems; read carefully for the time period and rate.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 06 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 520ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">06</span>
+            <div>
+              <h3 class="chapter-title">Trigonometry </h3>
+              <p class="chapter-desc">
+              Learn the standard values (0°, 30°, 45°, 60°, 90°) and the three identities by heart. Height and distance problems need a neat diagram first — draw it before you calculate.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 520ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">07</span>
+            <div>
+              <h3 class="chapter-title">Statistics</h3>
+              <p class="chapter-desc">
+              Mean, median and mode from grouped data, and drawing an ogive. Set out the table carefully; most errors are in the cumulative frequency column.
+             </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. MAKE YOUR REVISION COUNT (#revision)
+       - Pure white (#FFFFFF), 4-col desktop, stacked mobile
+       - One-by-one staggered scroll reveal (1 -> 2 -> 3 -> 4)
+       ========================================================= -->
+  <section class="revision-count-section py-5 stagger-group" id="revision">
+  <div class="container py-lg-2">
+    <h2 class="revision-count-heading stagger-child" style="--stagger-delay: 0ms;">
+      Revision plan
+    </h2>
+
+    <!-- DESKTOP VIEW (>= 992px): 5 Cards matching the 5 Revision Plan points -->
+    <div class="row g-4 d-lg-flex">
+      <!-- Point 01 -->
+      <div class="col-lg-4 col-md-6 stagger-child" style="--stagger-delay: 110ms;">
+        <div class="rev-desk-card">
+          <div class="rev-kicker">01</div>
+          <h3 class="rev-desk-title">Formula sheet</h3>
+          <p class="rev-desk-text">Make one formula sheet for mensuration, trigonometry and interest — read it daily</p>
+        </div>
+      </div>
+
+      <!-- Point 02 -->
+      <div class="col-lg-4 col-md-6 stagger-child" style="--stagger-delay: 220ms;">
+        <div class="rev-desk-card">
+          <div class="rev-kicker">02</div>
+          <h3 class="rev-desk-title">Theorem proofs</h3>
+          <p class="rev-desk-text">Write out two theorem proofs every day until you've covered them all twice</p>
+        </div>
+      </div>
+
+      <!-- Point 03 -->
+      <div class="col-lg-4 col-md-6 stagger-child" style="--stagger-delay: 330ms;">
+        <div class="rev-desk-card">
+          <div class="rev-kicker">03</div>
+          <h3 class="rev-desk-title">Constructions</h3>
+          <p class="rev-desk-text">Do one construction a day with the steps written underneath</p>
+        </div>
+      </div>
+
+      <!-- Point 04 -->
+      <div class="col-lg-4 col-md-6 stagger-child" style="--stagger-delay: 440ms;">
+        <div class="rev-desk-card">
+          <div class="rev-kicker">04</div>
+          <h3 class="rev-desk-title">Mixed practice</h3>
+          <p class="rev-desk-text">A full paper every weekend from January, timed at 3 hours</p>
+        </div>
+      </div>
+
+      <!-- Point 05 -->
+      <div class="col-lg-4 col-md-12 stagger-child" style="--stagger-delay: 550ms;">
+        <div class="rev-desk-card">
+          <div class="rev-kicker">05</div>
+          <h3 class="rev-desk-title">Final week</h3>
+          <p class="rev-desk-text">Only your formula sheet, theorem list and the questions you got wrong</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- =========================================================
+       6. AVOID COMMON MISTAKES (#mistakes)
+       - Vivid Tutopia Yellow (#FFC700), staggered heading -> text
+       ========================================================= -->
+  <section class="mistakes-banner-section py-5 stagger-group" id="mistakes">
+  <div class="container py-lg-1">
+    <div class="mistakes-inner-box">
+      <h2 class="mistakes-heading stagger-child" style="--stagger-delay: 0ms;">
+        Mistakes that cost marks
+      </h2>
+
+      <ul class="mistakes-list stagger-child" style="--stagger-delay: 120ms;">
+        <li class="mb-2">
+          <strong>Skipping steps in proofs.</strong> Every step needs a reason. A correct result with missing reasons loses marks.
+        </li>
+        <li class="mb-2">
+          <strong>Rubbed-out construction lines.</strong> Examiners look for the arcs — leave them.
+        </li>
+        <li class="mb-2">
+          <strong>Wrong units in mensuration.</strong> Check whether the question asks for cm², cm³ or litres.
+        </li>
+        <li class="mb-2">
+          <strong>Calculation errors under time pressure.</strong> Leave 10 minutes at the end to recheck arithmetic.
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+  <!-- =========================================================
+       7. PRACTISE WITH TUTOPIA (#practise-history)
+       - Dark Navy (#0B2840) + 3 Blue Action Cards (#0077C0)
+       - One-by-one staggered scroll reveal + hover lift & arrow nudge
+       ========================================================= -->
+  <section class="practise-history-section stagger-group" id="practise-history">
+    <div class="container">
+      <h2 class="practise-history-heading stagger-child" style="--stagger-delay: 0ms;">
+        Practise with Tutopia
+      </h2>
+
+      <div class="row g-3 g-md-4">
+        <!-- Card 1 -->
+        <div class="col-12 col-md-4 stagger-child" style="--stagger-delay: 110ms;">
+          <a  class="practise-blue-card">
+            <span class="practise-card-label">
+              Class 10 mock tests
+              <svg class="practise-card-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-md-4 stagger-child" style="--stagger-delay: 220ms;">
+          <a class="practise-blue-card">
+            <span class="practise-card-label">
+                Mathematics video lessons
+              <svg class="practise-card-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-md-4 stagger-child" style="--stagger-delay: 330ms;">
+          <a class="practise-blue-card">
+            <span class="practise-card-label">
+              All-subjects Class 10 pack
+             <svg class="practise-card-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. FREQUENTLY ASKED QUESTIONS (#faqs)
+       - Pure white (#FFFFFF), left-aligned heading + stacked Q&A
+       - One-by-one staggered scroll reveal + hover accent shift
+       ========================================================= -->
+  <section class="history-faqs-section py-5 stagger-group" id="faqs">
+    <div class="container py-lg-2">
+      <h2 class="history-faqs-heading stagger-child" style="--stagger-delay: 0ms;">
+        Frequently asked questions
+      </h2>
+
+      <div class="history-faq-list">
+        <!-- FAQ 1 -->
+        <div class="history-faq-item stagger-child" style="--stagger-delay: 100ms;">
+          <h3 class="history-faq-q">Which textbook does Madhyamik Mathematics follow? </h3>
+          <p class="history-faq-a">
+          Ganit Prakash (গণিত প্রকাশ), the WBBSE class 10 textbook.</p>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="history-faq-item stagger-child" style="--stagger-delay: 200ms;">
+          <h3 class="history-faq-q">When is the Madhyamik 2027 Mathematics exam?</h3>
+          <p class="history-faq-a">
+             The official routine says 22 February 2027. The board has proposed moving it to 12 March 2027; this page will be updated once that is confirmed.</p>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="history-faq-item stagger-child" style="--stagger-delay: 300ms;">
+          <h3 class="history-faq-q">Which topics should I practise most?</h3>
+          <p class="history-faq-a">
+          Geometry theorems, constructions and mensuration, because they bring the longer questions. But every topic appears in the paper, so don't skip any.</p>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="history-faq-item stagger-child" style="--stagger-delay: 400ms;">
+          <h3 class="history-faq-q">How should I use the weekend before the maths paper?</h3>
+          <p class="history-faq-a">
+          Under the official routine, there's a two-day gap before mathematics. Spend it on a full timed paper, then your formula sheet and theorem list.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="before-publish-section py-5 stagger-group" id="before-publishing">
+  <div class="container py-lg-1">
+    <div class="before-publish-card">
+      <span class="before-publish-badge">Editorial Checklist</span>
+      <h2 class="before-publish-heading stagger-child" style="--stagger-delay: 0ms;">
+        Before publishing
+      </h2>
+
+      <ul class="before-publish-list stagger-child" style="--stagger-delay: 120ms;">
+        <li>
+          Teacher to confirm the chapter list against the current Ganit Prakash and WBBSE syllabus. The draft leaves out "concept of measurement of angle", which older lists include; add it if it's still in the syllabus.
+        </li>
+        <li>
+          Topic-wise marks are deliberately left out: the third-party breakdowns found didn't add up. If a teacher has the official 2026 question pattern, add a marks column.
+        </li>
+        <li>
+          Link the product names to:
+          <a href="/shop/mock-test-class-10" class="bp-product-link">mock-test-class-10</a>,
+          <a href="/shop/class-10-video-app" class="bp-product-link">class-10-video-app</a>,
+          <a href="/shop/all-subjects-class-10" class="bp-product-link">all-subjects-class-10</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+ 
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="style.js"></script>
+ 
+</body>
+</html>

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhyamik History 2027: WBBSE Chapters & Question Pattern</title>
+  <meta name="description" content="Prepare for WBBSE Madhyamik History 2027 with all eight chapters, the marks pattern, map practice and revision tips in English and Bengali.">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+ 
+</head>
+<body>
+
+  
+  <header class="site-header seq-header">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between py-2 py-lg-3">
+
+        <!-- Left: Official TUTOPIA Blue Box Logo with Glowing Yellow Bulb -->
+        <a href="tutopia-madhyamik-2027.html" class="tutopia-brand" aria-label="Tutopia Home">
+          <img src="./logo-new.webp" alt="tutopia madhyamik subject" style="width: 150px; height:auto;">
+        </a>
+
+        <!-- Desktop Navigation Links (>= 992px) -->
+        <nav class="d-none d-lg-flex align-items-center gap-4 mx-auto" aria-label="History Guide Navigation">
+          <a href="#chapters-guide" class="desktop-nav-link">Chapters</a>
+          <a href="#question-pattern" class="desktop-nav-link">Question pattern</a>
+          <a href="#revision" class="desktop-nav-link">Revision</a>
+          <a href="#faqs" class="desktop-nav-link">FAQs</a>
+        </nav>
+
+        <!-- Spacer on Desktop to balance centered nav links -->
+        <div class="d-none d-lg-block" style="width: 112px;"></div>
+
+        <!-- Mobile Right Text Link (< 992px) -->
+        <a href="#question-pattern" class="d-inline-block d-lg-none mobile-guide-link">
+          History guide
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="history-hero" id="chapters">
+    <div class="container">
+      <div class="row align-items-end">
+
+        <!-- LEFT COLUMN: HEADINGS & DESCRIPTION -->
+        <div class="col-12 col-lg-4 hero-left-col">
+          <div class="hero-kicker seq-item" style="--delay: 80ms;">
+            WBBSE &nbsp;/&nbsp; CLASS 10 HISTORY
+          </div>
+
+          <h1 class="hero-main-title seq-item" style="--delay: 170ms;">
+            Madhyamik History 2027 
+          </h1>
+
+          <div class="hero-yellow-subtitle seq-item" style="--delay: 260ms;">
+            Chapter-wise preparation
+          </div>
+
+          <!-- Desktop Bengali & Supporting Description -->
+          <div class="seq-item" style="--delay: 350ms;">
+            
+            <p class="hero-desc-text">
+              Madhyamik History covers eight chapters, from how historians use evidence to how India dealt with Partition and reorganised its states. Build a timeline for each chapter, then practise explaining why events happened, who took part and what changed.
+            </p>
+            <p class="hero-bengali-text font-bengali">
+              <b>Exam date</b>: The published WBBSE programme schedules History for Thursday, 18 February 2027. The proposed March programme places History on Friday, 5 March 2027. The March date awaits official confirmation.
+            </p>
+            <p class="hero-bengali-text font-bengali">
+              <b>Marks and time</b>: 90 marks for the written paper and 10 for internal assessment. The published slot is 10:45 a.m. to 2 p.m., with the first 15 minutes for reading.
+            </p>
+          </div>
+
+          
+         
+        </div>
+
+        <!-- CENTER COLUMN: DESKTOP 3 SCHOOL STUDENTS ANCHORED TO BOTTOM -->
+        <div class="col-lg-4 justify-content-center align-self-end">
+          <div class="students-stage seq-student" style="margin-left: -24px; margin-right: -24px;">
+           <img src="./boy.webp" alt="" class="img-fluid">
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: TRANSLUCENT FROSTED BLUE GLASS ENQUIRY CARD -->
+        <div class="col-12 col-lg-4 hero-form-col">
+          <div class="glass-enquiry-card seq-card" id="enquiry-card">
+            <h2 class="glass-card-title">Student enquiry</h2>
+            <p class="glass-card-sub">Ask about History preparation</p>
+
+            <form id="historyEnquiryForm" novalidate>
+              <div class="mb-2 pb-1">
+                <label for="histStudentName" class="glass-field-label">Student name</label>
+                <input
+                  type="text"
+                  id="histStudentName"
+                  class="glass-white-input"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+
+              <div class="mb-2 pb-1">
+                <label for="histMobileNumber" class="glass-field-label">Mobile number</label>
+                <input
+                  type="tel"
+                  id="histMobileNumber"
+                  class="glass-white-input"
+                  placeholder="Enter a 10-digit number"
+                  maxlength="10"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label for="histQuestion" class="glass-field-label">Your question (optional)</label>
+                <input
+                  type="text"
+                  id="histQuestion"
+                  class="glass-white-input"
+                  placeholder="What would you like to know?"
+                />
+              </div>
+
+              <div id="histFormToast" class="d-none rounded-3 p-2 px-3 mb-3 small fw-semibold"></div>
+
+              <button type="submit" class="btn-submit-history">
+                Submit enquiry
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="pattern-section stagger-group" id="question-pattern">
+    <div class="container">
+      <h2 class="pattern-heading stagger-child" style="--stagger-delay: 0ms;">
+        Question pattern in the 2026 paper
+      </h2>
+      <p class="pattern-subtitle stagger-child" style="--stagger-delay: 110ms;">
+        Follow the instructions printed on your 2027 paper.
+      </p>
+
+      <!-- DESKTOP VIEW (>= 992px): 5 EQUAL ICE-BLUE CARDS IN ONE ROW -->
+      <div class="row g-3  d-lg-flex">
+        <!-- Card A -->
+        <div class="col-lg col-md-4 col-12 stagger-child" style="--stagger-delay: 200ms;">
+          <div class="pattern-card">
+            <div>
+              <span class="pattern-letter">A</span>
+              <h3 class="pattern-title">MCQ</h3>
+            </div>
+            <div class="pattern-formula">20 × 1 = 20.</div>
+          </div>
+        </div>
+
+        <!-- Card B -->
+        <div class="col-lg col-md-4 col-12 stagger-child" style="--stagger-delay: 320ms;">
+          <div class="pattern-card">
+            <div>
+              <span class="pattern-letter">B</span>
+              <h3 class="pattern-title">Very short answers</h3>
+            </div>
+            <div class="pattern-formula">16 &times; 1 = 16, with an option to answer the map-pointing subsection.</div>
+          </div>
+        </div>
+
+        <!-- Card C -->
+        <div class="col-lg col-md-4 col-12 stagger-child" style="--stagger-delay: 440ms;">
+          <div class="pattern-card">
+            <div>
+              <span class="pattern-letter">C</span>
+              <h3 class="pattern-title">Short explanations</h3>
+            </div>
+            <div class="pattern-formula">11 &times; 2 = 22</div>
+          </div>
+        </div>
+
+        <!-- Card D -->
+        <div class="col-lg col-md-4 col-12 stagger-child" style="--stagger-delay: 560ms;">
+          <div class="pattern-card">
+            <div>
+              <span class="pattern-letter">D</span>
+              <h3 class="pattern-title">Analytical answers</h3>
+            </div>
+            <div class="pattern-formula">6 &times; 4 = 24, with at least one answer from each subsection.</div>
+          </div>
+        </div>
+
+        <!-- Card E -->
+        <div class="col-lg col-md-4 col-12 stagger-child" style="--stagger-delay: 680ms;">
+          <div class="pattern-card">
+            <div>
+              <span class="pattern-letter">E</span>
+              <h3 class="pattern-title">Long answer</h3>
+            </div>
+            <div class="pattern-formula">1 &times; 8 = 8</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. YOUR CHAPTER-WISE GUIDE (#chapters-guide)
+       - Soft ice-blue (#EAF3FA), 2-col desktop (col-lg-6), 1-col mobile
+       - One-by-one staggered reveal (01 -> 08) & hover lift
+       ========================================================= -->
+  <section class="chapter-guide-section py-5 stagger-group" id="chapters-guide">
+    <div class="container py-lg-2">
+      <h2 class="chapter-guide-heading stagger-child" style="--stagger-delay: 0ms;">
+        Your chapter-wise guide
+      </h2>
+      <p class="chapter-guide-sub stagger-child" style="--stagger-delay: 70ms;">
+        Build a timeline, connect the causes and events, and explain what changed.
+      </p>
+
+      <div class="row g-3 g-lg-4">
+        <!-- Chapter 01 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 120ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">01</span>
+            <div>
+              <h3 class="chapter-title">Ideas of History</h3>
+              <p class="chapter-desc">
+                Cover new social history and the histories of sport, food, clothing, transport, the environment and women. Compare what official records, newspapers, memoirs, letters and photographs reveal, and identify one limitation of each source.
+
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 02 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 200ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">02</span>
+            <div>
+              <h3 class="chapter-title">Reform</h3>
+              <p class="chapter-desc">
+               Study nineteenth-century Bengal through newspapers and literature, the spread of Western and women’s education, and social and religious reform. Compare Rammohun Roy, Vidyasagar and the Brahmo movement. Use examples to explain the reach and limits of the Bengal Renaissance.
+
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 03 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 280ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">03</span>
+            <div>
+              <h3 class="chapter-title"> Resistance and Rebellion.</h3>
+              <p class="chapter-desc">
+                Link colonial forest and land policies to resistance. Compare the Chuar, Kol, Santhal and Munda uprisings, the Faraizi and Wahhabi movements and the Indigo Revolt by cause, leadership, location and outcome.
+
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 04 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 360ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">04</span>
+            <div>
+              <h3 class="chapter-title"> Early Stages of Collective Action</h3>
+              <p class="chapter-desc">
+               Study the Revolt of 1857, associations such as the Hindu Mela and Indian Association, and the growth of nationalism through texts and images such as Anandamath and Bharat Mata. Practise explaining how each helped shape political ideas.
+
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 05 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 440ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">05</span>
+            <div>
+              <h3 class="chapter-title">Alternative Ideas and Initiatives</h3>
+              <p class="chapter-desc">
+                Trace the growth of Bengali printing, publishing and education. Revise Serampore Press, Panchanan Karmakar, Upendrakishore Ray Chowdhury, science education and Prafulla Chandra Ray, the National Council of Education and Rabindranath’s educational experiments.
+
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 06 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 520ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">06</span>
+            <div>
+              <h3 class="chapter-title">Peasant, Worker and Left Movements</h3>
+              <p class="chapter-desc">
+               Study participation in the anti-Partition, Non-Cooperation, Civil Disobedience and Quit India movements. Compare trade-union and left organising with peasant struggles such as the Tebhaga movement.
+
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 07 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 600ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">07</span>
+            <div>
+              <h3 class="chapter-title">Women, Students and Marginalised Groups</h3>
+              <p class="chapter-desc">
+               Study women’s and students’ roles in mass movements and revolutionary activities. Revise the Namasudra movement, Ambedkar’s campaigns for Dalit rights and the Poona Pact.
+
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 08 -->
+        <div class="col-12 col-lg-6 stagger-child" style="--stagger-delay: 680ms;">
+          <div class="chapter-card d-flex align-items-start gap-3">
+            <span class="chapter-num">08</span>
+            <div>
+              <h3 class="chapter-title">Postcolonial India</h3>
+              <p class="chapter-desc">
+                Study the integration of princely states, Partition and refugee rehabilitation, and the linguistic reorganisation of states. Compare the cases of Junagadh, Hyderabad and Kashmir.
+
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. MAKE YOUR REVISION COUNT (#revision)
+       - Pure white (#FFFFFF), 4-col desktop, stacked mobile
+       - One-by-one staggered scroll reveal (1 -> 2 -> 3 -> 4)
+       ========================================================= -->
+  <section class="revision-count-section py-5 stagger-group" id="revision">
+    <div class="container py-lg-2">
+      <h2 class="revision-count-heading stagger-child" style="--stagger-delay: 0ms;">
+        Make your revision count
+      </h2>
+
+      <!-- DESKTOP VIEW (>= 992px): 4 Columns with Blue Kickers -->
+      <div class="row g-4 d-none d-lg-flex">
+        <div class="col-lg-4 stagger-child" style="--stagger-delay: 110ms;">
+          <div class="rev-desk-card">
+            <div class="rev-kicker">01</div>
+            <h3 class="rev-desk-title">Chapters 2–4</h3>
+            <p class="rev-desk-text">To connect reform, resistance and collective action</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 stagger-child" style="--stagger-delay: 220ms;">
+          <div class="rev-desk-card">
+            <div class="rev-kicker">02</div>
+            <h3 class="rev-desk-title">Chapters 5–7</h3>
+            <p class="rev-desk-text">Using a timeline to connect institutions with twentieth-century movements.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 stagger-child" style="--stagger-delay: 330ms;">
+          <div class="rev-desk-card">
+            <div class="rev-kicker">03</div>
+            <h3 class="rev-desk-title">Chapters 8 and 1</h3>
+            <p class="rev-desk-text">Practise one outline map of India each week using locations from recent papers and the textbook, such as Barasat, Ranchi, Jhansi and Delhi. Mark each place with a dot and a clear label.</p>
+          </div>
+        </div>
+
+       
+      </div>
+
+      <!-- MOBILE VIEW (< 992px): Stacked Vertical Items with Blue Headings -->
+      <div class="d-flex flex-column gap-4 d-lg-none">
+        <div class="rev-mob-item stagger-child" style="--stagger-delay: 110ms;">
+          <h3 class="rev-mob-title">Chapters 2–4</h3>
+          <p class="rev-mob-text">To connect reform, resistance and collective action</p>
+        </div>
+
+        <div class="rev-mob-item stagger-child" style="--stagger-delay: 220ms;">
+          <h3 class="rev-mob-title">Chapters 5–7</h3>
+          <p class="rev-mob-text">Using a timeline to connect institutions with twentieth-century movements</p>
+        </div>
+
+        <div class="rev-mob-item stagger-child" style="--stagger-delay: 330ms;">
+          <h3 class="rev-mob-title">Chapters 8 and 1</h3>
+          <p class="rev-mob-text">Practise one outline map of India each week using locations from recent papers and the textbook, such as Barasat, Ranchi, Jhansi and Delhi. Mark each place with a dot and a clear label.</p>
+        </div> 
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. AVOID COMMON MISTAKES (#mistakes)
+       - Vivid Tutopia Yellow (#FFC700), staggered heading -> text
+       ========================================================= -->
+  <section class="mistakes-banner-section py-5 stagger-group" id="mistakes">
+    <div class="container py-lg-1">
+      <div class="mistakes-inner-box">
+        <h2 class="mistakes-heading stagger-child" style="--stagger-delay: 0ms;">
+          Mistakes that cost marks
+        </h2>
+
+        <!-- Desktop Paragraph -->
+        <p class="mistakes-text-desktop stagger-child" style="--stagger-delay: 120ms;">
+         Keep similar movements distinct by checking the date, region and leadership. For 2 marks, answer in two or three focused sentences. For 4 and 8 marks, use the length given on the paper and support your points with examples. For a source or statement question, connect the evidence to the specific claim. Label each map location clearly.
+
+        </p>
+
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. PRACTISE WITH TUTOPIA (#practise-history)
+       - Dark Navy (#0B2840) + 3 Blue Action Cards (#0077C0)
+       - One-by-one staggered scroll reveal + hover lift & arrow nudge
+       ========================================================= -->
+  <section class="practise-history-section stagger-group" id="practise-history">
+    <div class="container">
+      <h2 class="practise-history-heading stagger-child" style="--stagger-delay: 0ms;">
+        Practise with Tutopia
+      </h2>
+
+      <div class="row g-3 g-md-4">
+        <!-- Card 1 -->
+        <div class="col-12 col-md-4 stagger-child" style="--stagger-delay: 110ms;">
+          <a href="https://shop.tutopialearningapp.com/products/history-class-10" class="practise-blue-card">
+            <span class="practise-card-label">
+              Class 10 History Smart Notes
+              <svg class="practise-card-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-md-4 stagger-child" style="--stagger-delay: 220ms;">
+          <a href="https://shop.tutopialearningapp.com/products/mock-test-class-10" class="practise-blue-card">
+            <span class="practise-card-label">
+              Class 10 Mock Tests
+              <svg class="practise-card-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-md-4 stagger-child" style="--stagger-delay: 330ms;">
+          <a href="https://shop.tutopialearningapp.com/products/class-10-history-video-app" class="practise-blue-card">
+            <span class="practise-card-label">
+              Class 10 History Video Lessons
+             <svg class="practise-card-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. FREQUENTLY ASKED QUESTIONS (#faqs)
+       - Pure white (#FFFFFF), left-aligned heading + stacked Q&A
+       - One-by-one staggered scroll reveal + hover accent shift
+       ========================================================= -->
+  <section class="history-faqs-section py-5 stagger-group" id="faqs">
+    <div class="container py-lg-2">
+      <h2 class="history-faqs-heading stagger-child" style="--stagger-delay: 0ms;">
+        Frequently asked questions
+      </h2>
+
+      <div class="history-faq-list">
+        <!-- FAQ 1 -->
+        <div class="history-faq-item stagger-child" style="--stagger-delay: 100ms;">
+          <h3 class="history-faq-q">How many chapters are there?</h3>
+          <p class="history-faq-a">
+            Eight. Prepare all eight for the objective and written sections.
+          </p>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="history-faq-item stagger-child" style="--stagger-delay: 200ms;">
+          <h3 class="history-faq-q">When is the History exam?</h3>
+          <p class="history-faq-a">
+            18 February, under the published programme. 5 March is the proposed date.
+
+          </p>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="history-faq-item stagger-child" style="--stagger-delay: 300ms;">
+          <h3 class="history-faq-q">How much is map pointing worth?</h3>
+          <p class="history-faq-a">
+            It was a four-mark subsection in the 2026 paper. Follow the choices specified on your paper.
+
+          </p>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="history-faq-item stagger-child" style="--stagger-delay: 400ms;">
+          <h3 class="history-faq-q">How should I practise long answers?</h3>
+          <p class="history-faq-a">
+            Plan the main points first, then explain each with relevant evidence. Try one cause-and-effect question and one comparison under timed conditions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="style.js"></script>
+ 
+</body>
+</html>
