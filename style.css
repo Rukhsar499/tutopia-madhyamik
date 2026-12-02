@@ -1932,3 +1932,291 @@
     .bp-product-link:hover {
       color: #FFC700;
     }
+    /* Section Base */
+.revision-banner-section {
+    background-color: #FFD11A;
+    padding: 56px 0 44px;
+    color: #1A1A1A;
+    overflow: hidden;
+}
+
+.revision-eyebrow {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #222222;
+    margin-bottom: 6px;
+}
+
+.revision-title {
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    font-weight: 800;
+    color: #1A1A1A;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.revision-subtitle {
+    font-size: 1rem;
+    color: #2B2B2B;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+/* Top Blue Pill Button + Hover */
+.btn-navy-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #0B57A4;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 12px 26px;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(11, 87, 164, 0.22);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.btn-navy-pill:hover {
+    background-color: #08427D;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(11, 87, 164, 0.35);
+}
+
+.btn-navy-pill .btn-icon-arrow {
+    transition: transform 0.3s ease;
+}
+
+.btn-navy-pill:hover .btn-icon-arrow {
+    transform: translate(3px, -3px);
+}
+
+/* Teacher Cards Grid (Desktop: 7 equal columns) */
+.teachers-track {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.teacher-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 4px 4px 10px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.teacher-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16);
+}
+
+.teacher-img-box {
+    background-color: #0B0B0B;
+    border-radius: 9px;
+    overflow: hidden;
+    aspect-ratio: 4 / 4.7;
+    margin-bottom: 9px;
+}
+
+.teacher-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform 0.4s ease;
+}
+
+.teacher-card:hover .teacher-img-box img {
+    transform: scale(1.06);
+}
+
+.teacher-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #1A1A1A;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0 4px;
+    transition: color 0.25s ease;
+}
+
+.teacher-card:hover .teacher-name {
+    color: #0B57A4;
+}
+
+/* Mobile & Tablet Slider: Shows 2 Cards at a time */
+@media (max-width: 991.98px) {
+    .teachers-slider-wrapper {
+        margin-right: -12px; /* Bleeds nicely to right edge on mobile */
+    }
+
+    .teachers-track {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        gap: 12px;
+        padding-bottom: 10px;
+        padding-right: 12px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none; /* Firefox */
+    }
+
+    .teachers-track::-webkit-scrollbar {
+        display: none; /* Chrome/Safari */
+    }
+
+    .teacher-card {
+        /* 2 cards visible + slight peek of 3rd card so user knows it slides */
+        flex: 0 0 calc(46% - 6px);
+        min-width: calc(46% - 6px);
+        scroll-snap-align: start;
+    }
+}
+
+/* White Info Strip */
+.live-info-bar {
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 16px 24px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #EEF5FC;
+    color: #0B57A4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.info-icon-box.info-icon-gold {
+    background-color: #FFF8E1;
+    color: #D99B00;
+}
+
+.info-label {
+    font-size: 0.78rem;
+    color: #666666;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.info-value {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #1A1A1A;
+    margin-top: 2px;
+}
+
+@media (min-width: 992px) {
+    .info-divider-lg {
+        border-left: 1px solid #EAEAEA;
+        padding-left: 24px;
+    }
+}
+
+/* Live Badge & Pulse */
+.live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #C92A2A;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.live-dot {
+    width: 7px;
+    height: 7px;
+    background-color: #C92A2A;
+    border-radius: 50%;
+    animation: pulseLive 1.5s infinite;
+}
+
+@keyframes pulseLive {
+    0% { box-shadow: 0 0 0 0 rgba(201, 42, 42, 0.6); }
+    70% { box-shadow: 0 0 0 6px rgba(201, 42, 42, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(201, 42, 42, 0); }
+}
+
+/* Red Watch Live Button + Hover */
+.btn-watch-live {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #C62828;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(198, 40, 40, 0.25);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.btn-watch-live .play-icon-box {
+    width: 20px;
+    height: 20px;
+    background: #FFFFFF;
+    color: #C62828;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.btn-watch-live:hover {
+    background-color: #A31D1D;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(198, 40, 40, 0.38);
+}
+
+.btn-watch-live:hover .play-icon-box {
+    transform: scale(1.12);
+}
+
+/* Bottom Tagline */
+.revision-footer-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 24px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #2B2B2B;
+    text-align: center;
+}
+
+.revision-footer-note .footer-line {
+    height: 1px;
+    width: 60px;
+    background-color: rgba(0, 0, 0, 0.22);
+}
