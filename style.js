@@ -153,5 +153,74 @@
       histToast.textContent = `Thank you, ${name}! Our History mentor will contact you on ${mobile}.`;
       histForm.reset();
     });
+
+    
+document.addEventListener("DOMContentLoaded", function () {
+
+    // English and Bengali page URL mapping
+    const languagePages = {
+        geography: {
+            english: "/madhyamik-geography-guide.html/",
+            bengali: "/bn/madhyamik-geography-guide.html/"
+        },
+        history: {
+            english: "/history/",
+            bengali: "/bn/history/"
+        },
+        mathematics: {
+            english: "/mathematics/",
+            bengali: "/bn/mathematics/"
+        },
+        "physical-science": {
+          english: "/physical-science/",
+          bengali: "/bn/physical-science/"
+      }
+    };
+
+    const currentPath = window.location.pathname.replace(/\/+$/, "") + "/";
+    const switchBtn = document.getElementById("language-switch-btn");
+    const switchText = document.getElementById("language-switch-text");
+
+    if (!switchBtn || !switchText) return;
+
+    let currentSubject = null;
+    let currentLanguage = null;
+
+    // Identify current subject and language
+    for (const subject in languagePages) {
+
+        const englishURL = languagePages[subject].english;
+        const bengaliURL = languagePages[subject].bengali;
+
+        if (currentPath === englishURL) {
+            currentSubject = subject;
+            currentLanguage = "english";
+            break;
+        }
+
+        if (currentPath === bengaliURL) {
+            currentSubject = subject;
+            currentLanguage = "bengali";
+            break;
+        }
+    }
+
+    // Hide button if page is not mapped
+    if (!currentSubject || !currentLanguage) {
+        switchBtn.style.display = "none";
+        return;
+    }
+
+    // Set opposite language URL
+    if (currentLanguage === "english") {
+        switchBtn.href = languagePages[currentSubject].bengali;
+        switchText.textContent = "বাংলা";
+    } else {
+        switchBtn.href = languagePages[currentSubject].english;
+        switchText.textContent = "English";
+    }
+
+});
+
   
   
