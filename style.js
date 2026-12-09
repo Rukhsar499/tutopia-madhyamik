@@ -69,7 +69,6 @@
     
     
 document.addEventListener("DOMContentLoaded", function () {
-
     const languagePages = {
         geography: {
             english: "/madhyamik-geography-guide.html",
@@ -94,7 +93,6 @@ document.addEventListener("DOMContentLoaded", function () {
     };
 
     const currentPath = window.location.pathname.replace(/\/+$/, "").toLowerCase();
-
     const switchBtn = document.getElementById("language-switch-btn");
     const switchText = document.getElementById("language-switch-text");
 
@@ -103,23 +101,31 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
     }
 
+    // Subfolder prefix (agar ho) detect karne ke liye helper
+    function getBasePrefix(fullPath, mappedPath) {
+        const idx = fullPath.lastIndexOf(mappedPath);
+        return idx > 0 ? fullPath.slice(0, idx) : "";
+    }
+
     let currentSubject = null;
     let currentLanguage = null;
+    let basePrefix = "";
 
     for (const subject in languagePages) {
-
         const englishURL = languagePages[subject].english.toLowerCase();
         const bengaliURL = languagePages[subject].bengali.toLowerCase();
 
-        if (currentPath === englishURL) {
+        if (currentPath === englishURL || currentPath.endsWith(englishURL)) {
             currentSubject = subject;
             currentLanguage = "english";
+            basePrefix = getBasePrefix(currentPath, englishURL);
             break;
         }
 
-        if (currentPath === bengaliURL) {
+        if (currentPath === bengaliURL || currentPath.endsWith(bengaliURL)) {
             currentSubject = subject;
             currentLanguage = "bengali";
+            basePrefix = getBasePrefix(currentPath, bengaliURL);
             break;
         }
     }
@@ -131,15 +137,14 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     if (currentLanguage === "english") {
-        switchBtn.href = languagePages[currentSubject].bengali;
+        switchBtn.href = basePrefix + languagePages[currentSubject].bengali;
         switchText.textContent = "বাংলা";
     } else {
-        switchBtn.href = languagePages[currentSubject].english;
+        switchBtn.href = basePrefix + languagePages[currentSubject].english;
         switchText.textContent = "English";
     }
 
     switchBtn.style.display = "flex";
-
 });
 
   

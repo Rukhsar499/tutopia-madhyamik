@@ -15,8 +15,12 @@
     }
 
     html {
-      scroll-behavior: smooth;
-    }
+    scroll-behavior: smooth;
+}
+
+#enquiry-form {
+    scroll-margin-top: 100px;
+}
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -1726,7 +1730,14 @@
     .practise-blue-card:hover .practise-card-arrow {
       transform: translate(3px, -3px);
     }
-
+.subject-guide-metas {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0D253F;
+    line-height: 1.35;
+    margin-top: 4px;
+    text-decoration: underline;
+}
     /* =========================================================
        8. FREQUENTLY ASKED QUESTIONS (#faqs)
        ========================================================= */
@@ -2242,7 +2253,124 @@
 #language-switch-btn:hover {
     transform: scale(1.05);
 }
+/* Form Main Container */
+.twf-form {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 32px 28px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  box-sizing: border-box;
+}
 
+/* Form Title ("Enquire Online") */
+.twf-form .twf-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+  text-align: center;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+/* Title ke neeche choti blue line */
+.twf-form .twf-title::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 3px;
+  background-color: #0275d8;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Message box (Success/Error messages ke liye) */
+.twf-form .twf-msg {
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Har Input Field ka Wrapper */
+.twf-form .twf-field {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.twf-form .twf-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Required Star (*) ka color red karne ke liye */
+.twf-form .twf-field label span,
+.twf-form .twf-field label .required {
+  color: #dc2626;
+}
+
+/* Text aur Mobile Input Boxes */
+.twf-form .twf-field input[type="text"],
+.twf-form .twf-field input[type="tel"],
+.twf-form .twf-field input[type="email"] {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Placeholder text color */
+.twf-form .twf-field input::placeholder {
+  color: #9ca3af;
+}
+
+/* Input par click (focus) karne par blue border */
+.twf-form .twf-field input:focus {
+  border-color: #0275d8;
+  box-shadow: 0 0 0 3px rgba(2, 117, 216, 0.15);
+}
+
+/* Submit Button */
+.twf-form button[type="submit"],
+.twf-form input[type="submit"],
+.twf-form .twf-submit {
+  width: 100%;
+  padding: 12px 20px;
+  margin-top: 6px;
+  background-color: #0066cc;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Submit Button Hover Effect */
+.twf-form button[type="submit"]:hover,
+.twf-form input[type="submit"]:hover,
+.twf-form .twf-submit:hover {
+  background-color: #0052a3;
+}
+
+.twf-form button[type="submit"]:active,
+.twf-form input[type="submit"]:active {
+  transform: scale(0.99);
+}
 @media (max-width: 767px) {
     #language-switch-btn {
         bottom: 15px;
